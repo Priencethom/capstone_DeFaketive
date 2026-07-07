@@ -1,0 +1,9 @@
+Project Summary
+
+DeFaketive is a web-based system designed to help Filipino online shoppers detect counterfeit and defective electronic gadgets by automatically analyzing customer reviews from Shopee, Lazada, TikTok Shop, and Temu PH. Using a lexicon-based sentiment analysis approach with a custom keyword dictionary, the system classifies reviews as positive, negative, or neutral, computes a product risk score, and recommends safer alternatives when a product is flagged as unreliable.
+
+The system is built using Python, developed under a hybrid Agile SCRUM and TDSP framework, and evaluated through accuracy, precision, recall, F1-score, SUS, and UMUX metrics to ensure both technical reliability and usability.
+
+However, the project acknowledges key limitations — it relies solely on user-generated reviews without physical product verification, may struggle with sarcasm and Taglish slang, and requires a stable internet connection to function. The recommendation engine is also basic, without advanced personalization, and the platform is web-only with no mobile app version.
+
+Overall, DeFaketive's importance lies in transforming a reactive, manual review-checking process into a proactive, automated consumer protection tool — making online shopping safer and more transparent for everyday Filipino buyers.
